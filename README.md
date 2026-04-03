@@ -1,1 +1,2 @@
 This project is a Contra-inspired 2D run-and-gun game developed using Unity. It features smooth player movement, shooting mechanics, enemy AI, multiple levels, and classic arcade-style gameplay. Designed to recreate the nostalgic experience of old-school action shooters with modern Unity tools.
+![2026-04-0310-46-49-ezgif com-optimize](https://github.com/user-attachments/assets/e701c6fd-05a5-462a-a6a7-4b4be483c138)
